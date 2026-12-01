@@ -33,6 +33,7 @@ A página foi desenvolvida com o objetivo de conscientizar as pessoas sobre os d
 ## Publicação
 
 Link público do projeto:
+https://anabeatriz-gomes.github.io/projeto-mobilidade/
 
 Aguardando publicação no GitHub Pages.
 
